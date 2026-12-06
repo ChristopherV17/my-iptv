@@ -5,10 +5,14 @@ http://190.61.101.11:7050/play/a07t/index.m3u8
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 #EXTINF:-1 tvg-id="Canal11.cr",Canal 11
 http://45.5.117.188:8000/play/a02w/index.m3u8
+#EXTINF:-1 tvg-id="QuinceUCR.cr@SD",Quince UCR (720p) [Not 24/7]
+https://wowza.ucr.ac.cr/quinceucr/_definst_/quinceucr.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNespanol.us",CNN en Espanol
 https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNinternational.us",CNN International 
 http://168.228.44.241:9997/play/a073/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlantic",Cartoon Network Latin America South Atlantic (1080p)
+http://158.172.217.18:8000/play/a03a/index.m3u8
 #EXTINF:-1 tvg-id="Azteca7.mx",Azteca 7
 http://187.245.231.226:8000/play/a0uz/index.m3u8
 #EXTINF:-1 tvg-id="Canal5.mx",Canal 5 XET-TDT
@@ -31,16 +35,12 @@ http://45.171.64.30:6060/play/a03i/index.m3u8
 http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
 #EXTINF:-1 tvg-id="Multipremier.mx",MultiPremier 
 http://168.196.127.137:6001/play/a08n/index.m3u8
-#EXTINF:-1 tvg-id="Golden.mx",Golden 
-http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
-#EXTINF:-1 tvg-id="GoldenEdge.mx",Golden Edge 
-http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8
-#EXTINF:-1 tvg-id="GoldenPlus.mx",Golden Plus 
+#EXTINF:-1 tvg-id="Golden.mx",Golden
+http://181.224.200.5:2277/play/a0do/index.m3u8
+#EXTINF:-1 tvg-id="GoldenEdge.mx",Golden Edge
+http://181.78.12.119:16123/play/ch47/index.m3u8
+#EXTINF:-1 tvg-id="GoldenPlus.mx",Golden Plus
 http://45.5.118.152:8000/play/a03p/index.m3u8
-#EXTINF:-1 tvg-id="GoldenPremier.mx",Golden Premier 
-http://200.57.28.141:8540/play/a0ln
-#EXTINF:-1 tvg-id="GoldenPremier2.mx",Golden Premier 2 
-http://200.57.28.141:8540/play/a0lo
 #EXTINF:-1 tvg-id="AXN.mx",AXN 
 https://streaming.onnethn.com/AXN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNAndes.ec",AXN
@@ -59,13 +59,11 @@ https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 http://38.65.175.84:8000/play/a093/index.m3u8
 #EXTINF:-1 tvg-id="FX.mx",FX
 https://barinaslive1.boldmss.com/FX/FX.isml/FX.m3u8
-#EXTINF:-1 tvg-id="HBO.mx",HBO
+#EXTINF:-1 tvg-id="HBOLatinAmerica.us@SD",HBO Latin America (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://streaming.onnethn.com/HBO/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO2.mx",HBO 2 HD
-http://45.171.64.30:6060/play/a00i/index.m3u8
-#EXTINF:-1 tvg-id="HBOFamily.mx",HBO Family
-http://45.171.64.30:6060/play/a00k/index.m3u8
+#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD",HBO Xtreme Latin America
+http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 tvg-id="StudioUniversal.ar",Studio Universal
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
 #EXTINF:-1 tvg-id="UniversalTV.co",Universal TV
@@ -114,5 +112,14 @@ https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
 #EXTINF:-1 tvg-id="ESPNExtra.ar",ESPN Extra 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
 https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.mpd
+#EXTINF:-1 tvg-id="FOX.mx@HD",FOX (1080p)
+http://186.33.57.100:8000/play/a1t9/index.m3u8
+#EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica",FOX Central (1080p)
+http://181.78.106.127:5000/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="FOXCentral.mx@Guatemala",FOX Central Guatemala (1080p)
+http://186.33.57.100:8000/play/a2on/index.m3u8
 #EXTINF:-1 tvg-id="NBAtv.us",NBA TV
 http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 tvg-id="RealMadridTV.es@SD",Real Madrid TV (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://90.163.85.113:8093/stream/26/index.m3u8
