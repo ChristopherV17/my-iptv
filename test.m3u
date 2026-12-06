@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="FUTV.cr@SD",FUTV (1080p)
+http://45.228.234.9:8000/play/a06o/index.m3u8
+#EXTINF:-1 tvg-id="FUTV.cr@SD",FUTV
+http://190.61.90.17:40000/play/a03v/index.m3u8\
+#EXTINF:-1 tvg-id="TigoSports.cr@SD",Tigo Sports (720p) [Geo-blocked]
+https://live20.bozztv.com/akamaissh101/ssh101/livetigocr/playlist.m3u8
